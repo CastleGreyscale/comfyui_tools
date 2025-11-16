@@ -1,0 +1,21 @@
+# Ignore everything by default
+*
+
+# Track specific directories
+!.gitignore
+!./**
+!README.md
+!comfyui_run.fish
+
+
+
+
+
+# Exclude sensitive/cache data
+**/*.log
+**/*.bak
+**/*.backup
+**/cache/
+**/Cache/
+**/*password*
+**/*secret*
