@@ -16,12 +16,12 @@ set -l projects \
 # Define quality presets
 # Format: "Preset Name|Flags|Description"
 set -l quality_presets \
-    "Qwen|--lowvram|Qwen + Lora" \
-    "Asset (Fast)|--highvram|Fast iteration, auto precision" \
-    "Qwen (FP32)|--normalvram --force-fp32|Maximum quality for final output" \
-    "Quality (FP32)|--highvram --force-fp32|Maximum quality for final output" \
-    "Video (WAN)|--highvram --force-fp16 --fp8_e4m3fn-text-enc|Optimized for WAN video generation" \
-    "Sage Attention (Experimental)|--highvram --use-sage-attention --disable-xformers|Requires sage-attn package installed" \
+    "Low Vram|--lowvram|Large Models" \
+    "High Vram|--highvram|24GB+ Vram" \
+    "Low Vram 32bit |--normalvram --force-fp32|Maximum Quality Large Models" \
+    "High Vram 32bit|--highvram --force-fp32|Max Ram Max Quality" \
+    "Hight Vram 16bit fp8 text encoder|--highvram --force-fp16 --fp8_e4m3fn-text-enc|Video Settings" \
+    "Sage Attention |--highvram --use-sage-attention --disable-xformers|SageAttention High Vram" \
     "Custom|ASK|Manually enter flags"
 
 # Display project menu
